@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "İlk MustafaOS sürümü. Yeni ikon ve temel özellikler."
+  "notes": "Üst çubuk boşluğu, öncelik kutusu ve arama alanı düzeltildi."
 }
