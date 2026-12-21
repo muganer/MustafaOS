@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "4 haneli PIN kilidi ve alt menülü (sekmeli) arayüz eklendi."
+  "notes": "Mühendis sekmesi (ISO 286), bilimsel hesap makinesi (fx-82MS), Oyun sekmesi (Sudoku) ve güncelleme düzeltmesi eklendi."
 }
