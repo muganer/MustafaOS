@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "Mühendis sekmesi (ISO 286), bilimsel hesap makinesi (fx-82MS), Oyun sekmesi (Sudoku) ve güncelleme düzeltmesi eklendi."
+  "notes": "Sudoku oyununda alt sayı butonları kaldırıldı, doğrudan telefon klavyesiyle giriş eklendi."
 }
