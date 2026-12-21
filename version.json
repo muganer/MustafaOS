@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "Sudoku kutularındaki 0/1 yazıları kaldırıldı ve Güncelle butonu düzeltildi."
+  "notes": "Tarayıcı açmadan doğrudan uygulama içinde % ilerleme çubuğuyla APK indirme sistemi eklendi."
 }
