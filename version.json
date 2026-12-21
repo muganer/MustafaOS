@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "Üst çubuk boşluğu, öncelik kutusu ve arama alanı düzeltildi."
+  "notes": "4 haneli PIN kilidi ve alt menülü (sekmeli) arayüz eklendi."
 }
