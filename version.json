@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
-  "apk_url": "https://github.com/muganer/MustafaOS/releases/latest/download/MustafaOS.apk",
-  "notes": "Tarayıcı açmadan doğrudan uygulama içinde % ilerleme çubuğuyla APK indirme sistemi eklendi."
+  "version": "1.1.0",
+  "apk_url": "https://github.com/muganer/MustafaOS/releases/download/v1.1.0/MustafaOS.apk",
+  "notes": "Neon tema, Notlar defteri ve gorevler.json tek seferlik aktarimi, 2048, Yakit ve Aidat modulu."
 }
